@@ -2,6 +2,18 @@
   "schema_version": 1,
   "snapshots": [
     {
+      "collected_at": "2026-12-10T09:38:00Z",
+      "forecast_time": "2026-12-10T10:36:00Z",
+      "http_validators": {
+        "etag": "\"e02bb-662444fd1b39a\"",
+        "last-modified": "Thu, 10 Dec 2026 09:36:36 GMT"
+      },
+      "observation_time": "2026-12-10T09:33:00Z",
+      "path": "OVATION/2026/12/10/20261210T103600Z.json",
+      "sha256": "5d9ea3eb1d1b01181c1f4fd129f96595154df0c2ae2b9a407fb7aa655bdd4e18",
+      "source_url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json"
+    },
+    {
       "collected_at": "2026-12-10T09:34:00Z",
       "forecast_time": "2026-12-10T10:31:00Z",
       "http_validators": {
@@ -3443,18 +3455,6 @@
       "observation_time": "2026-12-09T09:37:00Z",
       "path": "OVATION/2026/12/09/20261209T103700Z.json",
       "sha256": "8b33e2268c8bc4e49c6e3cbe61f4c7464ff53d935b6ce90554f8f225c97c276e",
-      "source_url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json"
-    },
-    {
-      "collected_at": "2026-12-09T09:38:00Z",
-      "forecast_time": "2026-12-09T10:32:00Z",
-      "http_validators": {
-        "etag": "\"e0912-662302ee6e2d4\"",
-        "last-modified": "Wed, 09 Dec 2026 09:35:45 GMT"
-      },
-      "observation_time": "2026-12-09T09:32:00Z",
-      "path": "OVATION/2026/12/09/20261209T103200Z.json",
-      "sha256": "31ed448c05643801ee8ebccf2f6d6d25171a721118d585ddae4b8c7349fc7c5a",
       "source_url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json"
     }
   ],
