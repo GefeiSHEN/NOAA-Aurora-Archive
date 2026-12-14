@@ -1,5 +1,7 @@
 # NOAA Aurora Archive
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=aurora-forecast)
+
 NOAA's numeric OVATION aurora forecasts, preserved byte-for-byte for both hemispheres and published for AuroraWatch. Python 3.11+ and native GitHub Actions; no third-party Python dependencies.
 
 Source: [NOAA OVATION JSON](https://services.swpc.noaa.gov/json/ovation_aurora_latest.json). See [Data credit](#data-credit).
